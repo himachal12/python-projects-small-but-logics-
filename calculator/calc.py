@@ -28,13 +28,16 @@ def calc_with_same_number() :
 calculation = True
 
 while calculation == True :
-    question = input("Do you want to perform another calculation with the same number then yes and if new calculation  ? (yes/no): ").lower()
+    question = input("Do you want to perform another calculation with the same number then yes and if new calculation then no and if exit then exit  ? (yes/no/exit): ").lower()
     if question == "yes" :
         result = calc_with_same_number()
         print("Result:", result)
     elif question == "no" :
         result = calc()
         print("Result:", result)
+    elif question == "exit" :
+        break 
+    
     
     
     

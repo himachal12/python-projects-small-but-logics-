@@ -14,7 +14,7 @@ def number_guess() :
         else :
             
             
-            print(f"since u guess one already so you have {attempts} attempts remaining to guess the number.")
+           
             while attempts > 1 :
                 
                 if user_guess >computer_number :
