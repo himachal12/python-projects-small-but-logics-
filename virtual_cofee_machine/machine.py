@@ -156,7 +156,7 @@ def cappuccino_resources() :
 
 
 order()
-order_again = input("would you like to order again ? type yes or no : ").lower()
+order_again = input("would you like to order again ? type yes to make  or no for turning machine off : ").lower()
 while order_again == "yes" :
     order()
     order_again = input("would you like to order again ? type yes or no : ").lower()
