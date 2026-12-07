@@ -1,8 +1,8 @@
-from prettytable import PrettyTable
-table = PrettyTable()
-table.add_column("Pokemon", ["Pikachu", "Charmander", "Squirtle"])
-table.add_column("Type", ["Electric", "Fire", "Water"])
-table.align = "l"
+from turtle import *
+timmy = Turtle()
+timmy.shape("turtle")
+timmy.color('red')
 
-table.add_row(["Bulbasaur", "Grass/Poison"])
-print(table)
+screeny = Screen()
+screeny.exitonclick()
+
