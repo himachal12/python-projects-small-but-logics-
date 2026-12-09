@@ -16,9 +16,10 @@
 # using the for loop
 
 from turtle import *
+import random
 
 
-
+color = ["red", "blue", "yellow"]
 safu = Turtle()
 safu.shape("turtle")
 def shape(no_of_side):
@@ -30,6 +31,7 @@ def shape(no_of_side):
         safu.right(angle)
 
 for i in range (3,11) :
+    safu.pencolor(random.choice(color))
     shape(i)                   #i give the no of side which ranges from the 3 to 10 
 
 screen = Screen()
