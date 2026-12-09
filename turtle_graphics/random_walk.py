@@ -4,6 +4,7 @@ from random import *
 safu = Turtle()
 safu.shape("turtle")
 safu.width(30)
+safu.speed(45)
 colour = ["red","darkred","crimson","firebrick", "indianred","salmon","coral","tomato","orangered","orange","darkorange","gold","yellow"]
 movements = [
     lambda : safu.forward(30),
