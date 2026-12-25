@@ -7,9 +7,20 @@ class Score :
         self.score_text.hideturtle()
         self.score_text.goto(0, 215)
         self.score = 0
-        self.score_text.write(f'score is , {self.score}' ,  align="center", font=("Arial", 16, "bold"))
+        self.high_scorew = 0 
+        self.score_text.write(f'score : {self.score}  High score: {self.high_scorew} '        ,  align="center", font=("Arial", 16, "bold"))
 
     def score_update(self) :
         self.score += 1 
         self.score_text.clear()
-        self.score_text.write(f'Score is  {self.score}' ,  align="center", font=("Arial", 16, "bold"))
+        
+        self.score_text.write(f'Score is  {self.score}  High score: {self.high_scorew}' ,  align="center", font=("Arial", 16, "bold"))
+
+    def high_score(self) :
+        if self.score > self.high_scorew :
+             
+            self.high_scorew = self.score
+        self.score = 0
+        self.score_text.clear()
+
+        self.score_text.write(f'Score is  {self.score}  High score: {self.high_scorew}' ,  align="center", font=("Arial", 16, "bold"))

@@ -66,15 +66,17 @@ while game_on :
         
     
     if snake.segments[0].xcor() > 245 or snake.segments[0].xcor() < -245 or snake.segments[0].ycor() < -245 or snake.segments[0].ycor() > 245 :
-        over.write("game over")
-        game_on = False
+        scorew.high_score()
+        snake.reset_snake()
+        
 
 
     for segment in snake.segments[1:] :
         
         if snake.segments[0].distance(segment) < 10 :
-           over.write("game over")
-           game_on = False 
+           scorew.high_score() 
+           snake.reset_snake()
+           
 
     
     

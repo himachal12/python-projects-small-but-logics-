@@ -21,7 +21,7 @@ class Snake() :
     def extend (self) :
         self.add_segment(self.segments[-1].position())
 
-
+    
 
     def move(self):
         for seg in range(len(self.segments) - 1, 0, -1):
@@ -51,7 +51,16 @@ class Snake() :
         if self.segments[0].heading() != 0 :
             self.segments[0].setheading(180)
        
-                                                 
+
+    def reset_snake(self) :
+        for seg in self.segments :
+            seg.goto(1000,1000)
+
+        self.segments.clear()
+        
+        for position in starting_position :
+            self.add_segment(position)
+
    
 
 
