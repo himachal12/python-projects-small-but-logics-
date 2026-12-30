@@ -35,10 +35,18 @@ while game_on :
                   unguessed_state.append(missing)
 
         df = pd.DataFrame(unguessed_state)
-        df.to_csv("unguessed state ")
+        df.to_csv("unguessed state.csv ")
         break
     clean_answer = answer_state.strip().capitalize()
+    if clean_answer =="Exit" :
+                for missing in state_list :
+                    if missing not in guessed_state :
+                        unguessed_state.append(missing)
     
+                df = pd.DataFrame(unguessed_state)
+                df.to_csv("unguessed state.csv ")
+                game_on = False
+                break
     if clean_answer in state_list and clean_answer not in guessed_state :
         state_row = data[data["state"] == clean_answer]
         state_x = state_row["x"].values[0]
@@ -53,15 +61,7 @@ while game_on :
         score += 1 
         score_text.clear()
         score_text.write(f"You guessed {score} state out of 50", align="left", font=("Arial", 14, "bold"))
-    elif clean_answer =="Exit" :
-            for missing in state_list :
-                if missing not in guessed_state :
-                    unguessed_state.append(missing)
-
-            df = pd.DataFrame(unguessed_state)
-            df.to_csv("unguessed state ")
-            game_on = False
-            break
+    
     elif clean_answer not in state_list:
         messagebox.showinfo(title="Plz try again", message=f"The entered state {clean_answer} isnt the state of the US")
     
